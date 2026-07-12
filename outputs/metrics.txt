@@ -1,0 +1,5 @@
+=== MODEL PERFORMANCE ===
+
+              Model  Accuracy  Precision   Recall  F1 Score
+Logistic Regression     0.680   0.745614 0.708333  0.726496
+      Random Forest     0.775   0.800000 0.833333  0.816327
